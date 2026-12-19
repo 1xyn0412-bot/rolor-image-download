@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>罗尔·柯思凡 · 角色设定图</title>
+<meta name="description" content="罗尔·柯思凡 角色设定：月猫男1，职业 学者/占星，原图下载。">
+<style>
+  :root {
+    --bg: #fff8f0;
+    --panel: #ffffff;
+    --line: #f0dcc6;
+    --line-strong: #e7c9a8;
+    --text: #2a221c;
+    --muted: #8d7b6a;
+    --orange: #d9822b;
+    --orange-hi: #f0a34a;
+    --orange-deep: #a85a16;
+    --orange-soft: #fff1e2;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  ::selection { background: rgba(240, 163, 74, .35); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(1100px 520px at 50% -10%, rgba(240, 163, 74, .26), transparent 62%),
+      linear-gradient(180deg, #fffdf9 0%, var(--bg) 40%, #fff1e0 100%);
+    color: var(--text);
+    font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.7;
+    padding: clamp(28px, 4vw, 64px) 20px clamp(48px, 5.6vw, 92px);
+  }
+  .wrap { width: 100%; max-width: clamp(1160px, 76vw, 1500px); margin: 0 auto; }
+
+  /* ── 顶部跳转 ── */
+  .top-nav { display: flex; justify-content: flex-end; margin-bottom: clamp(10px, 1.2vw, 18px); }
+  .site-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: clamp(8px, .7vw, 11px) clamp(16px, 1.3vw, 22px);
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid var(--line);
+    color: var(--orange-deep);
+    font-size: clamp(13px, .95vw, 15px);
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-decoration: none;
+    box-shadow: 0 8px 20px -16px rgba(168, 90, 22, .55);
+    transition: border-color .15s ease, transform .15s ease, background .15s ease;
+  }
+  .site-link:hover { border-color: var(--orange); transform: translateY(-1px); background: var(--orange-soft); }
+
+  /* ── 头部 ── */
+  .hero { text-align: left; margin-bottom: clamp(28px, 3.2vw, 52px); }
+  .hero h1 {
+    margin: 0;
+    font-family: "Songti SC", "Noto Serif SC", "SimSun", Georgia, serif;
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: .05em;
+    font-size: clamp(38px, 4.8vw, 88px);
+    color: #2a1e15;
+  }
+  .hero h1 .zh { display: inline-flex; align-items: center; flex-wrap: wrap; }
+  .hero h1 .job-icon {
+    display: inline-block;
+    width: .58em;
+    height: .58em;
+    margin-left: .16em;
+    vertical-align: -.05em;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(150, 95, 35, .28));
+  }
+
+  /* ── 简介 / 外貌特征 ── */
+  .intro {
+    display: grid;
+    grid-template-columns: 1.05fr 1.35fr;
+    gap: clamp(16px, 1.4vw, 24px);
+    margin-bottom: clamp(16px, 1.4vw, 24px);
+  }
+  @media (max-width: 860px) { .intro { grid-template-columns: 1fr; } }
+  .box {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: clamp(20px, 1.6vw, 30px) clamp(22px, 1.8vw, 34px);
+    box-shadow: 0 10px 26px -22px rgba(168, 90, 22, .42);
+  }
+  .box h2 {
+    margin: 0 0 clamp(10px, .9vw, 14px);
+    font-size: clamp(12px, .85vw, 14px);
+    font-weight: 600;
+    letter-spacing: .3em;
+    color: var(--orange);
+  }
+  .box p { margin: 0; font-size: clamp(15px, 1.05vw, 19px); color: #4a3b2e; }
+  .box p + p { margin-top: clamp(8px, .7vw, 13px); }
+
+  /* ── 注意事项 ── */
+  .warn {
+    background:
+      linear-gradient(180deg, rgba(240, 163, 74, .16), rgba(240, 163, 74, .03)),
+      var(--panel);
+    border: 1px solid rgba(217, 130, 43, .36);
+    border-radius: 14px;
+    padding: clamp(20px, 1.7vw, 32px) clamp(22px, 1.9vw, 36px);
+    margin-bottom: clamp(32px, 3.2vw, 56px);
+    box-shadow: 0 12px 30px -24px rgba(168, 90, 22, .5);
+  }
+  .warn h2 {
+    margin: 0 0 clamp(10px, 1vw, 16px);
+    font-size: clamp(15px, 1.1vw, 19px);
+    font-weight: 700;
+    color: var(--orange-deep);
+    letter-spacing: .08em;
+  }
+  .warn-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: clamp(9px, .8vw, 14px);
+  }
+  .warn-list li {
+    position: relative;
+    padding-left: clamp(20px, 1.6vw, 26px);
+    font-size: clamp(14.5px, 1vw, 18px);
+    color: #4a3b2e;
+  }
+  .warn-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .72em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--orange);
+    box-shadow: 0 0 0 3px rgba(217, 130, 43, .16);
+  }
+  .warn-extra {
+    margin: clamp(12px, 1vw, 18px) 0 0;
+    padding-top: clamp(12px, 1vw, 18px);
+    border-top: 1px dashed rgba(217, 130, 43, .3);
+    font-size: clamp(14.5px, 1vw, 18px);
+    color: #4a3b2e;
+  }
+
+  /* ── 图集 ── */
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: clamp(10px, 1vw, 16px);
+    margin-bottom: clamp(14px, 1.2vw, 22px);
+  }
+  .section-head.sep { margin-top: clamp(38px, 3.6vw, 60px); }
+  .section-head h2 {
+    margin: 0;
+    font-size: clamp(19px, 1.4vw, 25px);
+    font-weight: 600;
+    letter-spacing: .1em;
+    color: #2a1e15;
+  }
+  .section-head span {
+    font-size: clamp(11px, .8vw, 13px);
+    letter-spacing: .28em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .sub-head {
+    margin: clamp(20px, 1.9vw, 30px) 0 clamp(12px, 1vw, 18px);
+    font-size: clamp(16px, 1.15vw, 21px);
+    font-weight: 600;
+    letter-spacing: .06em;
+    color: var(--orange-deep);
+  }
+  .sub-head:first-of-type { margin-top: 0; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(16px, 1.4vw, 24px);
+  }
+  .grid.two { grid-template-columns: repeat(2, 1fr); }
+  .grid + .grid { margin-top: clamp(16px, 1.4vw, 24px); }
+  .grid.two .thumb { height: clamp(260px, 26vw, 440px); }
+  .single { max-width: 600px; margin: 0 auto; }
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .grid.two { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 28px -24px rgba(168, 90, 22, .5);
+    transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(217, 130, 43, .55);
+    box-shadow: 0 16px 34px -24px rgba(168, 90, 22, .55);
+  }
+  .feature { margin-bottom: 0; }
+  .thumb {
+    background: #fdf7ef;
+    height: clamp(250px, 22vw, 360px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(10px, .9vw, 14px);
+  }
+  .feature .thumb { height: clamp(260px, 36vw, 600px); }
+  .thumb.tall { height: clamp(320px, 40vw, 640px); }
+  .single .thumb.tall { height: clamp(320px, 40vw, 600px); }
+  .thumb img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+  .thumb.wide img { width: 100%; height: 100%; object-fit: contain; }
+  .meta { padding: clamp(14px, 1.1vw, 20px) clamp(15px, 1.2vw, 22px) clamp(16px, 1.3vw, 22px); display: flex; flex-direction: column; gap: 11px; flex: 1; }
+  .meta h3 { font-size: clamp(16px, 1.1vw, 20px); margin: 0; font-weight: 600; letter-spacing: .04em; color: #2a1e15; }
+  .spec { color: var(--muted); font-size: clamp(12px, .85vw, 14.5px); display: flex; gap: 9px; flex-wrap: wrap; }
+  .spec span::before { content: "·"; margin-right: 9px; color: #d8c3ac; }
+  .spec span:first-child::before { content: none; margin: 0; }
+  .dl {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: clamp(11px, .85vw, 15px) 14px;
+    border-radius: 9px;
+    background: linear-gradient(180deg, var(--orange-hi), var(--orange));
+    color: #fff;
+    font-size: clamp(13.5px, .95vw, 16px);
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: .06em;
+    box-shadow: 0 10px 22px -10px rgba(217, 130, 43, .65);
+    transition: filter .15s ease;
+  }
+  .dl:hover { filter: brightness(1.06); }
+  .dl svg { width: clamp(15px, 1vw, 18px); height: clamp(15px, 1vw, 18px); flex: 0 0 auto; }
+
+  @media (orientation: landscape) and (max-height: 560px) {
+    body { padding-top: 24px; padding-bottom: 40px; }
+    .hero { margin-bottom: 22px; }
+  }
+
+  footer {
+    margin-top: clamp(26px, 2.8vw, 44px);
+    text-align: center;
+    color: var(--muted);
+    font-size: clamp(12px, .85vw, 14px);
+    line-height: 1.9;
+    letter-spacing: .04em;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top-nav">
+      <a class="site-link" href="https://1xyn0412-bot.github.io/abyss-image-download/">← 阿比斯 Abyss</a>
+    </div>
+
+    <header class="hero">
+      <h1>
+        <span class="zh">罗尔·柯思凡<img class="job-icon" src="images/scholar-icon.png" alt="最终幻想14 学者职业图标" title="学者 Scholar"><img class="job-icon" src="images/astrologian-icon.png" alt="最终幻想14 占星术士职业图标" title="占星术士 Astrologian"></span>
+      </h1>
+    </header>
+
+    <section class="intro">
+      <div class="box">
+        <h2>简介</h2>
+        <p>月猫男1 职业：学者/占星</p>
+      </div>
+      <div class="box">
+        <h2>外貌特征</h2>
+        <p>短毛三花猫/长须小豹（？）塑，头发和尾巴只有橙白两色但耳背毛是黑色的，耳朵上没有斑点只是黑色渐变，脸上花纹比较多注意。性格比较活泼，可以随意画开心/使坏的表情。</p>
+      </div>
+    </section>
+
+    <section class="warn">
+      <h2>注意事项</h2>
+      <ul class="warn-list">
+        <li>锚点主要是面纹（无法省略，除非是画不出细节的小豆丁）和发色</li>
+        <li>耳朵尖为黑色</li>
+        <li>【圈外的老师请注意一下只有猫耳没有人耳】</li>
+      </ul>
+      <p class="warn-extra">头发的橙色部分画成棕黄——橙都可以，可以有自己的饱和度处理，不要太离谱就行</p>
+    </section>
+
+    <div class="section-head">
+      <h2>常服三视图</h2>
+      <span>Original Files</span>
+    </div>
+
+    <article class="card feature">
+      <a class="thumb wide" href="images/rolor-casual-sheet.jpg" target="_blank" rel="noopener">
+        <img src="images/rolor-casual-sheet.jpg" alt="罗尔·柯思凡 常服三视图：含色卡与服饰部件" loading="lazy">
+      </a>
+      <div class="meta">
+        <div class="spec"><span>2665 × 1573</span><span>917 KB</span><span>JPG</span></div>
+        <a class="dl" href="images/rolor-casual-sheet.jpg" download="罗尔·柯思凡-常服三视图.jpg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+          下载原图
+        </a>
+      </div>
+    </article>
+
+    <div class="section-head sep">
+      <h2>后脑勺头发画法示例</h2>
+      <span>Hair Guide</span>
+    </div>
+
+    <div class="single">
+      <article class="card">
+        <a class="thumb tall" href="images/rolor-hair-back.jpg" target="_blank" rel="noopener">
+          <img src="images/rolor-hair-back.jpg" alt="后脑勺头发画法示例：原图偏长，希望画得更圆、贴合后脑一点" loading="lazy">
+        </a>
+        <div class="meta">
+          <div class="spec"><span>1200 × 1908</span><span>391 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/rolor-hair-back.jpg" download="罗尔·柯思凡-后脑勺头发画法示例.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-head sep">
+      <h2>学者校服三视图</h2>
+      <span>Three Views</span>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <a class="thumb tall" href="images/rolor-scholar-front.jpg" target="_blank" rel="noopener">
+          <img src="images/rolor-scholar-front.jpg" alt="罗尔·柯思凡 学者校服正视图：绿蓝配色长外套" loading="lazy">
+        </a>
+        <div class="meta">
+          <h3>正视图</h3>
+          <div class="spec"><span>1200 × 2283</span><span>223 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/rolor-scholar-front.jpg" download="罗尔·柯思凡-学者校服-正视图.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb tall" href="images/rolor-scholar-back.jpg" target="_blank" rel="noopener">
+          <img src="images/rolor-scholar-back.jpg" alt="罗尔·柯思凡 学者校服背视图：绿色长外套背面" loading="lazy">
+        </a>
+        <div class="meta">
+          <h3>背视图</h3>
+          <div class="spec"><span>1200 × 2283</span><span>225 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/rolor-scholar-back.jpg" download="罗尔·柯思凡-学者校服-背视图.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb tall" href="images/rolor-scholar-side.jpg" target="_blank" rel="noopener">
+          <img src="images/rolor-scholar-side.jpg" alt="罗尔·柯思凡 学者校服侧视图" loading="lazy">
+        </a>
+        <div class="meta">
+          <h3>侧视图</h3>
+          <div class="spec"><span>1200 × 2283</span><span>220 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/rolor-scholar-side.jpg" download="罗尔·柯思凡-学者校服-侧视图.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-head sep">
+      <h2>参考例图</h2>
+      <span>References</span>
+    </div>
+
+    <h3 class="sub-head">QQ人（常服）</h3>
+    <div class="single">
+      <article class="card">
+        <a class="thumb" href="images/rolor-chibi-casual.jpg" target="_blank" rel="noopener">
+          <img src="images/rolor-chibi-casual.jpg" alt="罗尔·柯思凡 QQ人（常服）：红白配色、开心表情" loading="lazy">
+        </a>
+        <div class="meta">
+          <div class="spec"><span>1236 × 1236</span><span>97 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/rolor-chibi-casual.jpg" download="罗尔·柯思凡-QQ人（常服）.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-head">QQ人（学者校服）</h3>
+    <div class="grid two">
+      <article class="card">
+        <a class="thumb" href="images/rolor-chibi-scholar-1.webp" target="_blank" rel="noopener">
+          <img src="images/rolor-chibi-scholar-1.webp" alt="罗尔·柯思凡 QQ人（学者校服）1：绿蓝外套站立像" loading="lazy">
+        </a>
+        <div class="meta">
+          <div class="spec"><span>1792 × 1808</span><span>102 KB</span><span>WEBP</span></div>
+          <a class="dl" href="images/rolor-chibi-scholar-1.webp" download="罗尔·柯思凡-QQ人（学者校服）1.webp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="images/rolor-chibi-scholar-2.webp" target="_blank" rel="noopener">
+          <img src="images/rolor-chibi-scholar-2.webp" alt="罗尔·柯思凡 QQ人（学者校服）2：与蝴蝶互动的Q版" loading="lazy">
+        </a>
+        <div class="meta">
+          <div class="spec"><span>2048 × 2048</span><span>301 KB</span><span>WEBP</span></div>
+          <a class="dl" href="images/rolor-chibi-scholar-2.webp" download="罗尔·柯思凡-QQ人（学者校服）2.webp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-head">猫塑（学者校服）</h3>
+    <div class="single">
+      <article class="card">
+        <a class="thumb" href="images/rolor-cat-scholar.webp" target="_blank" rel="noopener">
+          <img src="images/rolor-cat-scholar.webp" alt="罗尔·柯思凡 猫塑（学者校服）：猫形Q版" loading="lazy">
+        </a>
+        <div class="meta">
+          <div class="spec"><span>800 × 800</span><span>75 KB</span><span>WEBP</span></div>
+          <a class="dl" href="images/rolor-cat-scholar.webp" download="罗尔·柯思凡-猫塑（学者校服）.webp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-head">正比（学者校服）</h3>
+    <div class="grid two">
+      <article class="card">
+        <a class="thumb" href="images/rolor-full-scholar-1.webp" target="_blank" rel="noopener">
+          <img src="images/rolor-full-scholar-1.webp" alt="罗尔·柯思凡 正比（学者校服）1：与黑发角色互动的插画" loading="lazy">
+        </a>
+        <div class="meta">
+          <div class="spec"><span>2191 × 1913</span><span>558 KB</span><span>WEBP</span></div>
+          <a class="dl" href="images/rolor-full-scholar-1.webp" download="罗尔·柯思凡-正比（学者校服）1.webp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="images/rolor-full-scholar-2.png" target="_blank" rel="noopener">
+          <img src="images/rolor-full-scholar-2.png" alt="罗尔·柯思凡 正比（学者校服）2：半身立绘" loading="lazy">
+        </a>
+        <div class="meta">
+          <div class="spec"><span>1576 × 2120</span><span>2.2 MB</span><span>PNG</span></div>
+          <a class="dl" href="images/rolor-full-scholar-2.png" download="罗尔·柯思凡-正比（学者校服）2.png">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <footer>
+      流动墓碑@沃仙曦染：点击图片可放大预览 · 下载按钮直接保存原文件 · 罗尔·柯思凡
+    </footer>
+  </div>
+</body>
+</html>
